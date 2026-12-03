@@ -3,7 +3,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-// Endpoint 1: raíz - mensaje de bienvenida con info del servidor
+// Endpoint 1 
 app.get('/', (req, res) => {
   res.json({
     mensaje: 'Backend de prueba corriendo correctamente',
@@ -12,11 +12,11 @@ app.get('/', (req, res) => {
   });
 });
 
-// Endpoint 2: saludo personalizado - recibe un nombre por parámetro de ruta
+// Endpoint
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
   res.json({
-    mensaje: `Hola, ${nombre}! Bienvenido a la práctica de Node.js.`
+    mensaje: `Hola, ${nombre}! Esta API se encuentra corriendo correctamente.`,
   });
 });
 
